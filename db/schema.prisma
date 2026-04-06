@@ -1,0 +1,17 @@
+// db/schema.prisma
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Motor {
+  id         Int     @id @default(autoincrement())
+  name       String
+  kv         Int
+  maxThrust  Float
+  weight     Float
+}
